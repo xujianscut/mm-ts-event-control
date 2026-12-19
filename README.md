@@ -21,6 +21,7 @@ logs/autodl/     早期在 AutoDL 上跑的 weather1 / weather2 / traffic / medi
 logs/early/      07-16～07-18 早期 Raiden 输出的本地副本（与 logs/raiden 部分重复）
 data/processed/  实验直接读取的 .npz 缓存（原 ~/v2_cache；仅在上面的数据包里）
 data/gid/        聚类 bootstrap 用的分组 ID（gid_<ds>.npy，按风暴 / 活动区分组）
+data/cv_cyclone_oof/  按风暴分组 5 折 CV 的逐样本折外概率（<ds>_f<折>_s<起始seed>.npz）
 raw_manifests/   重建原始数据用的清单和下载脚本、IBTrACS 快照
 ```
 
@@ -131,10 +132,13 @@ bash /path/to/code/me_dl.sh
 | `eb_` | `excess_boot.py` | 对净互补（ensemble − 同模态 control）直接做分组 bootstrap，`--enc weak/strong` | 07-21 |
 | `xb_` | `extra_baselines.py` | 补充基线：穷举加权融合、逐样本门控 MoE | 07-21 |
 | `mcv.out` | `mimic_cv.py` | MIMIC-Eye 按患者 5 折 CV | 07-21 |
+| `cvc_` / `cvagg_` | `cv_cyclone.py` / `cv_cyclone_agg.py` | 气旋任务（`dt`、`hursat`）按风暴分组 5 折 CV，每个风暴恰好进一次测试集：跨模态集成 vs 同模态集成、预训练初始化 + 辅助损失的联合微调（跨模态 vs 同模态），按风暴配对 bootstrap。每个作业 = 1 折 × 5 个 seed（`a` = 2026～2030，`b` = 2031～2035）；`cvagg_<ds>.out` 是汇总 | 10-26 |
 | `a2_` | `audit2.py` | 前一版统一审计（Δfull、Δens、置换检验、图像置换掉幅） | 07-19 |
 | `ctrl_` | `control.py` | 前一版同模态对照（2 个 init 的 best-modality 集成） | 07-19 |
 | `ens_` / `audit_` | `ens.py` / `audit.py` | 更早的 ensemble 和审计 | 07-18～07-19 |
 | `subset.out`、`lf.out`、`solar.out`、`cv.out`、`dt*.out` 等 | `subset_cls.py`、`single_cls.py`、`cv_me.py`、`train_v2_raiden.py` 等 | 07-16～07-18 早期探索（SubsetSelect、门控融合 v2、ShaSpec / TimeCAP 复现） | 早期 |
+
+复现 CV 汇总不需要 GPU：把 `data/cv_cyclone_oof/*.npz` 放到 `~/cvcyc/` 下，运行 `python code/cv_cyclone_agg.py dt`（或 `hursat`），输出与 `logs/raiden/cvagg_<ds>.out` 一致（DT-ET 跨模态 − 同模态 +0.027 [0.020, 0.034]，HURSAT-ET +0.009 [0.001, 0.018]，DT-ET 联合微调 +0.024 [0.015, 0.032]）。
 
 其他脚本：`make_gid*.py` 生成 `data/gid/`；`gen_jobs.py` 批量生成作业脚本；`shaspec_raiden.py`、`tstext_raiden.py` 分别是 ShaSpec 和 TimeCAP 等价基线的复现；`monotone_cls.py`、`train_v2_raiden.py` 是被放弃的早期方法。
 

@@ -1,0 +1,117 @@
+[agg hursat] seeds per fold: [10, 10, 10, 10, 10]
+{
+ "ds": "hursat",
+ "N": 36879,
+ "storms": 904,
+ "pos": 0.0331,
+ "seeds": 10,
+ "best_counts": {
+  "time": 0,
+  "image": 10
+ },
+ "f1": {
+  "time": [
+   0.6528,
+   0.0106
+  ],
+  "image": [
+   0.7398,
+   0.0087
+  ],
+  "best": [
+   0.7398,
+   0.0087
+  ],
+  "ens": [
+   0.7578,
+   0.0088
+  ],
+  "ctrl": [
+   0.7485,
+   0.0067
+  ],
+  "jx": [
+   0.7547,
+   0.0069
+  ],
+  "js": [
+   0.7491,
+   0.0047
+  ]
+ },
+ "contrasts": {
+  "ens-ctrl": {
+   "diff": 0.0093,
+   "ci95": [
+    0.0013,
+    0.0176
+   ],
+   "p2": 0.0232,
+   "seeds_pos": "9/10"
+  },
+  "jx-js": {
+   "diff": 0.0056,
+   "ci95": [
+    -0.0008,
+    0.0117
+   ],
+   "p2": 0.085,
+   "seeds_pos": "9/10"
+  },
+  "ens-best": {
+   "diff": 0.018,
+   "ci95": [
+    0.0106,
+    0.0254
+   ],
+   "p2": 0.0,
+   "seeds_pos": "10/10"
+  },
+  "jx-best": {
+   "diff": 0.0149,
+   "ci95": [
+    0.0063,
+    0.0237
+   ],
+   "p2": 0.0006,
+   "seeds_pos": "9/10"
+  },
+  "jx-ens": {
+   "diff": -0.0031,
+   "ci95": [
+    -0.0111,
+    0.0051
+   ],
+   "p2": 0.4442,
+   "seeds_pos": "3/10"
+  },
+  "js-ctrl": {
+   "diff": 0.0006,
+   "ci95": [
+    -0.0084,
+    0.0099
+   ],
+   "p2": 0.8984,
+   "seeds_pos": "6/10"
+  }
+ },
+ "diversity": {
+  "cross_disagree": 0.0945,
+  "cross_doublefault": 0.0194,
+  "ctrl_disagree": 0.0261,
+  "ctrl_doublefault": 0.0264
+ },
+ "cond_perm": {
+  "cross": {
+   "drop": 0.0562,
+   "drop_sd": 0.011,
+   "perm_p_max": 0.0
+  },
+  "ctrl": {
+   "drop": 0.0533,
+   "drop_sd": 0.0159,
+   "perm_p_max": 0.0
+  }
+ }
+}
+CVAGG_JSON {"ds": "hursat", "N": 36879, "storms": 904, "pos": 0.0331, "seeds": 10, "best_counts": {"time": 0, "image": 10}, "f1": {"time": [0.6528, 0.0106], "image": [0.7398, 0.0087], "best": [0.7398, 0.0087], "ens": [0.7578, 0.0088], "ctrl": [0.7485, 0.0067], "jx": [0.7547, 0.0069], "js": [0.7491, 0.0047]}, "contrasts": {"ens-ctrl": {"diff": 0.0093, "ci95": [0.0013, 0.0176], "p2": 0.0232, "seeds_pos": "9/10"}, "jx-js": {"diff": 0.0056, "ci95": [-0.0008, 0.0117], "p2": 0.085, "seeds_pos": "9/10"}, "ens-best": {"diff": 0.018, "ci95": [0.0106, 0.0254], "p2": 0.0, "seeds_pos": "10/10"}, "jx-best": {"diff": 0.0149, "ci95": [0.0063, 0.0237], "p2": 0.0006, "seeds_pos": "9/10"}, "jx-ens": {"diff": -0.0031, "ci95": [-0.0111, 0.0051], "p2": 0.4442, "seeds_pos": "3/10"}, "js-ctrl": {"diff": 0.0006, "ci95": [-0.0084, 0.0099], "p2": 0.8984, "seeds_pos": "6/10"}}, "diversity": {"cross_disagree": 0.0945, "cross_doublefault": 0.0194, "ctrl_disagree": 0.0261, "ctrl_doublefault": 0.0264}, "cond_perm": {"cross": {"drop": 0.0562, "drop_sd": 0.011, "perm_p_max": 0.0}, "ctrl": {"drop": 0.0533, "drop_sd": 0.0159, "perm_p_max": 0.0}}}

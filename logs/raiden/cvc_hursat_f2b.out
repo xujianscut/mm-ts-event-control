@@ -1,0 +1,7 @@
+[cvcyc hursat fold2] N=36879 tr/va/te=22154/7620/7105 storms te=181 pos te=0.033 dev=cuda
+  seed2031 best=image {'time': np.float64(0.6545), 'image': np.float64(0.7489), 'best2': np.float64(0.7533), 'jx': np.float64(0.7599), 'js': np.float64(0.751)} (2125s)
+  seed2032 best=image {'time': np.float64(0.6407), 'image': np.float64(0.7578), 'best2': np.float64(0.7494), 'jx': np.float64(0.7679), 'js': np.float64(0.7495)} (1655s)
+  seed2033 best=image {'time': np.float64(0.626), 'image': np.float64(0.7426), 'best2': np.float64(0.7577), 'jx': np.float64(0.7646), 'js': np.float64(0.7556)} (1142s)
+  seed2034 best=image {'time': np.float64(0.6316), 'image': np.float64(0.7596), 'best2': np.float64(0.7816), 'jx': np.float64(0.7248), 'js': np.float64(0.756)} (1544s)
+  seed2035 best=image {'time': np.float64(0.6372), 'image': np.float64(0.7233), 'best2': np.float64(0.7541), 'jx': np.float64(0.7566), 'js': np.float64(0.7404)} (1444s)
+CVCYC_DONE_hursat_f2_s2031

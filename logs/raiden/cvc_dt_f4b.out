@@ -1,0 +1,7 @@
+[cvcyc dt fold4] N=46469 tr/va/te=27985/9318/9166 storms te=215 pos te=0.071 dev=cuda
+  seed2031 best=time {'time': np.float64(0.7799), 'image': np.float64(0.7694), 'best2': np.float64(0.7824), 'jx': np.float64(0.7976), 'js': np.float64(0.774)} (1161s)
+  seed2032 best=image {'time': np.float64(0.7758), 'image': np.float64(0.7828), 'best2': np.float64(0.7922), 'jx': np.float64(0.8142), 'js': np.float64(0.7885)} (1711s)
+  seed2033 best=time {'time': np.float64(0.7869), 'image': np.float64(0.7921), 'best2': np.float64(0.7907), 'jx': np.float64(0.8229), 'js': np.float64(0.7764)} (1506s)
+  seed2034 best=time {'time': np.float64(0.7949), 'image': np.float64(0.8001), 'best2': np.float64(0.7793), 'jx': np.float64(0.8193), 'js': np.float64(0.7759)} (1633s)
+  seed2035 best=time {'time': np.float64(0.7953), 'image': np.float64(0.7723), 'best2': np.float64(0.7963), 'jx': np.float64(0.8353), 'js': np.float64(0.7782)} (1313s)
+CVCYC_DONE_dt_f4_s2031

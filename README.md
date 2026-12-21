@@ -146,7 +146,8 @@ bash /path/to/code/me_dl.sh
 
 Raiden：`qsub -jc gtn-container_g1_dev`（A100），conda base，torch 2.5.1+cu121。作业脚本头部有 UGE 参数，所有路径都假设在 `~` 下运行（`cd ~; python -u <script>.py --dataset <ds> --seeds 2026 ... 2035`）。换机器时需要把脚本里的 `/home/jianxu/` 和 `~/v2_cache` 改成本地路径（`grep -n "home/jianxu\|v2_cache" code/*.py`）。
 
-## 数据许可
+## 许可
 
+- 本仓库代码以 MIT 许可证发布(见 LICENSE)。数据按下列各来源的原始许可使用。
 - 本包中的派生数据来自 Digital Typhoon（CC BY 4.0，Kitamoto et al. 2023）、HURSAT-B1 与 IBTrACS（NOAA，公有领域）、SDOBenchmark（MIT），使用时请引用各数据集的原始出处。
 - MIMIC-Eye 派生数据受 PhysioNet Credentialed Health Data License 约束，本仓库和数据包均不包含。
